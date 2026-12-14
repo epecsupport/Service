@@ -17,3 +17,6 @@ autolink: true
 | SEL     | 751/751A Relays                 | 10/26       | 40 Weeks   |
 | SEL     | Cables (ALL are made to order)  | 10/26       | 6-12 Weeks |
 | SOCOMEC | 800V Disconnects                | 11/12/26    | 30 Days    |
+| PC&S    | 127 Series                      | 12/10/26    | 10 Weeks   |
+| PC&S    | 144 Series                      | 12/10/26    | 10 Weeks   |
+| PC&S    | 546 Series                      | 12/10/26    | 14 Weeks   |
