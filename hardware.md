@@ -30,15 +30,16 @@ Torque Specifications:
 
 ## MCCB Mounting Screws:
 
-| Application           | Size        | McMaster  | Pkg Qty |
-|-----------------------|-------------|-----------|---------|
-| 3VA61/3VA62 Standard  | M4-0.7 x 80 | 95836A244 | 10      |
-|         Nut for Above | M4-0.7 SSF  | 97400A380 | 100     |
-| 3VA61/3VA62 Extended* | 8-32 x 4.5" | 90272A362 | 10      |
-|         Nut for Above | 8-32 SSF    | 94831A005 | 100     |
-|     Bracket for Above | N/A         | QT-00006B | 1       |
+| Application            | Size        | McMaster  | Pkg Qty |
+|------------------------|-------------|-----------|---------|
+| 3VA61/3VA62 Standard*  | M4-0.7 x 80 | 95836A244 | 10      |
+|         Nut for Above  | M4-0.7 SSF  | 97400A380 | 100     |
+| 3VA61/3VA62 Extended** | 8-32 x 4.5" | 90272A362 | 10      |
+|         Nut for Above  | 8-32 SSF    | 94831A005 | 100     |
+|     Bracket for Above  | N/A         | QT-00006B | 1       |
 
-*Extended screw for use with QT-00006B standoff bracket when mixed with 3VA63/3VA64
+*Can use 8-32 x 3.25" if necessary, 92224A174 bolt / 93083A102 serrated flange nut
+**Extended screw for use with QT-00006B standoff bracket when mixed with 3VA63/3VA64
 
 ## 4000A Switchboard Bus
 Line side, cable landing points:
