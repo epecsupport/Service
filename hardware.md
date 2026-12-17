@@ -4,7 +4,7 @@ title: Hardware List
 ---
 
 # Standard Hardware:
-ALL GRADE 5 UNLESS OTHERWISE NOTED
+ALL GRADE 5 ZINC PLATED STEEL UNLESS OTHERWISE NOTED
 
 Torque Specifications:
 - 1/4”-20 – 8 lbs-ft
@@ -27,6 +27,18 @@ Torque Specifications:
 | 3/8"-16 x 1"    | 11126212 | 2270 | 95475A624 | 25  |
 | 3/8"-16 x 1.5"  | 11126214 | ea   | 95475A628 | 25  |
 | 3/8"-16 x 2.75" | 11126219 | ea   | 95475A635 | 10  |
+
+## MCCB Mounting Screws:
+
+| Application           | Size        | McMaster  | Pkg Qty |
+|-----------------------|-------------|-----------|---------|
+| 3VA61/3VA62 Standard  | M4-0.7 x 80 | 95836A244 | 10      |
+|         Nut for Above | M4-0.7 SSF  | 97400A380 | 100     |
+| 3VA61/3VA62 Extended* | 8-32 x 4.5" | 90272A362 | 10      |
+|         Nut for Above | 8-32 SSF    | 94831A005 | 100     |
+|     Bracket for Above | N/A         | QT-00006B | 1       |
+
+* Extended screw for use with QT-00006B standoff bracket when mixed with 3VA63/3VA64
 
 ## 4000A Switchboard Bus
 Line side, cable landing points:
