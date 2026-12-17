@@ -39,6 +39,7 @@ Torque Specifications:
 |     Bracket for Above  | N/A         | QT-00006B | 1       |
 
 *Can use 8-32 x 3.25" if necessary, 92224A174 bolt / 93083A102 serrated flange nut
+
 **Extended screw for use with QT-00006B standoff bracket when mixed with 3VA63/3VA64
 
 ## 4000A Switchboard Bus
