@@ -52,20 +52,21 @@ EPEC Office ship-to code: 32805
 Accounting Office: [1815 Forest Hills Road W, Wilson NC 27893](https://maps.app.goo.gl/62XMDhEyyWQsagEo8)\
 Wilson Facility: [2700 Forest Hills Loop SW, Wilson NC 27893](https://maps.app.goo.gl/KPr4og716kuvsqfB9)
 
-| Name              | Title                   | Location      | Phone             | Email                             |
-|-------------------|-------------------------|---------------|-------------------|-----------------------------------|
-| Jimmy Sauls       | President               | Remote        | 252-289-0186      | jamessauls@qt-corporation.com     |
-| Martin Kelleher   | Chief Financial Officer | Remote        | 978-314-8618      | martinkelleher@qt-corporation.com |
-| Cyndi Siers       | Financial Controller    | QT Accounting | 919-921-2613      | cyndisiers@qt-corporation.com     |
-| Cathy Bunn        | Staff Accountant        | QT Accounting | 252-674-1557 x21  | cathybunn@qt-corporation.com      |
-| Jamie Garris      | Accounts Payable        | QT Accounting | 252-674-1557 x23  | jamiegarris@qt-corporation.com    |
-| Tyson Sauls       | Plant Manager           | QT Wilson     | 252-399-7600 x201 | tysonsauls@qt-corporation.com     |
-| Zach Miller       | Engineering Manager     | QT Wilson     | 919-360-2291      | zachmiller@qt-corporation.com     |
-| Allen "AJ" Howard | Electrical Engineer     | QT Wilson     |                   | allenhoward@qt-corporation.com    |
-| Sophia Donovan    | Associate Engineer      | QT Wilson     |                   | sophiadonovan@qt-corporation.com  |
-| Tom Jackson       | Expediter               | QT Wilson     | 252-640-7707      | tomjackson@qt-corporation.com     |
-| Haley Nagel       | Purchaser               | Remote        | 919-920-0956      | haleybroggi@qt-corporation.com    |
-| Duane Johnson     | Warehouse               | QT Wilson     | 919-971-1590      | duanejohnson@qt-corporation.com   |
+| Name              | Title                   | Location       | Phone             | Email                             |
+|-------------------|-------------------------|----------------|-------------------|-----------------------------------|
+| Jimmy Sauls       | President               | Remote         | 252-289-0186      | jamessauls@qt-corporation.com     |
+| Martin Kelleher   | Chief Financial Officer | Remote         | 978-314-8618      | martinkelleher@qt-corporation.com |
+| Cyndi Siers       | Financial Controller    | QT Accounting  | 919-921-2613      | cyndisiers@qt-corporation.com     |
+| Cathy Bunn        | Staff Accountant        | QT Accounting  | 252-674-1557 x21  | cathybunn@qt-corporation.com      |
+| Jamie Garris      | Accounts Payable        | QT Accounting  | 252-674-1557 x23  | jamiegarris@qt-corporation.com    |
+| Tyson Sauls       | Plant Manager           | QT Wilson      | 252-399-7600 x201 | tysonsauls@qt-corporation.com     |
+| Zach Miller       | Engineering Manager     | QT Engineering | 919-360-2291      | zachmiller@qt-corporation.com     |
+| Allen "AJ" Howard | Electrical Engineer     | QT Engineering |                   | allenhoward@qt-corporation.com    |
+| Matt Overman      | Mechanical Engineer     | QT Engineering |                   | mattoverman@qt-corporation.com    |
+| Sophia Donovan    | Associate Engineer      | QT Engineering |                   | sophiadonovan@qt-corporation.com  |
+| Tom Jackson       | Expediter               | QT Wilson      | 252-640-7707      | tomjackson@qt-corporation.com     |
+| Haley Nagel       | Purchaser               | Remote         | 919-920-0956      | haleybroggi@qt-corporation.com    |
+| Duane Johnson     | Warehouse               | QT Wilson      | 919-971-1590      | duanejohnson@qt-corporation.com   |
 
 ## [QT Goldsboro Manufacturing Plant](https://qt-corporation.com/)
 [501 N James St, Goldsboro NC 27530](google.com/maps/place/QT+Corporation+-+Goldsboro/data=!4m2!3m1!1s0x0:0x48ae8dc441bd8657?sa=X&ved=1t:2428&ictx=111)
@@ -76,7 +77,7 @@ Wilson Facility: [2700 Forest Hills Loop SW, Wilson NC 27893](https://maps.app.g
 | Kim Ingram     | VP of Industrial Standards | QT Goldsboro | 919-722-9428 | kimingram@qt-corporation.com     |
 | Shirley Copple | Project Manager            | QT Goldsboro | 916-709-5221 | shirleycopple@qt-corporation.com |
 | Logan Barnes   | Shipping & Receiving       | QT Goldsboro | 919-648-8214 | loganbarnes@qt-corporation.com   |
-| Eric Jaslove   | Drafter                    | QT Goldsboro | 919-270-8961 | ericjaslove@qt-corporation.com   |
+| Eric Jaslove   | Hat Rack                   | QT Goldsboro | 919-270-8961 | ericjaslove@qt-corporation.com   |
 
 ## [Schweitzer Engineering Laboratories (SEL)](http://selinc.com)
 
