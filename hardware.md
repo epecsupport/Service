@@ -38,7 +38,7 @@ Torque Specifications:
 |         Nut for Above | 8-32 SSF    | 94831A005 | 100     |
 |     Bracket for Above | N/A         | QT-00006B | 1       |
 
-* Extended screw for use with QT-00006B standoff bracket when mixed with 3VA63/3VA64
+*Extended screw for use with QT-00006B standoff bracket when mixed with 3VA63/3VA64
 
 ## 4000A Switchboard Bus
 Line side, cable landing points:
