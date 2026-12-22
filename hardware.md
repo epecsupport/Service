@@ -43,6 +43,14 @@ Torque Specifications:
 
 **Extended screw for use with QT-00006B standoff bracket when mixed with 3VA63/3VA64
 
+## Misc. MCCB Hardware: 
+
+| Application              | Size            | McMaster  | Pkg Qty |
+|--------------------------|-----------------|-----------|---------|
+| Noark M3 lug tray screw* | M3-0.5 x 8      | 95836A207 | 50      |
+
+*Small screw that holds small plastic tray to a single lug.  NOT the terminal cover screws.
+
 ## 4000A Switchboard Bus
 Line side, cable landing points:
 
