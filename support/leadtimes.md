@@ -8,7 +8,7 @@ autolink: true
 
 | Vendor  | Component                       | Last Update | Lead Time  |
 |---------|---------------------------------|-------------|------------|
-| Siemens | 3WA ACB                         | 11/17/26    | 15 Weeks   |
+| Siemens | 3WA ACB                         | 12/22/26    | 15 Weeks   |
 | Siemens | 3VA41 (Thermal Mag)             | 12/22/26    | 4 Weeks    |
 | Siemens | 3VA51/52 (Thermal Mag)          | 12/22/26    | 8 Weeks    |
 | Siemens | 3VA53/54 (Thermal Mag)          | 12/22/26    | 9 Weeks    |
