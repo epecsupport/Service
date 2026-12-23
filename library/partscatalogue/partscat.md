@@ -16,6 +16,9 @@ autolink: true
 
 ## QT Specific Parts Diagrams:
 
+### Reference Drawings:
+ - Spacer Group, 4000A ACB WA non-D09 on WL bus - [View](4000A_ACB_Spacers.pdf) / [Download](https://raw.githubusercontent.com/epecsupport/Service/main/library/partscatalogue/4000A_ACB_Spacers.pdf)
+
 ### Pull Boxes:
 - Transition Group, 3000A Pull Box - [View](3000a_pullbox.pdf) / [Download](https://raw.githubusercontent.com/epecsupport/Service/main/library/partscatalogue/3000a_pullbox.pdf) / [Image](3000a_pullbox.png)
 - Transition Group, 4000A Pull Box - [View](4000a_pullbox.pdf) / [Download](https://raw.githubusercontent.com/epecsupport/Service/main/library/partscatalogue/4000a_pullbox.pdf) / [Image](4000a_pullbox.png)
